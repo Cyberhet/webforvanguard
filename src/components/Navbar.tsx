@@ -6,9 +6,6 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center space-x-3">
-          <span className="text-white/90 font-medium tracking-tight">
-            {BRAND.NAME}
-          </span>
           <span className="px-2 py-0.5 rounded-full bg-white/10 text-xs font-semibold text-white/80 border border-white/10 tracking-widest uppercase">
             {BRAND.PRODUCT}
           </span>
